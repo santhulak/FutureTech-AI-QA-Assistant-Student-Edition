@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+
+# Generated data and exports
+data/inspection_results/*
+!data/inspection_results/.gitkeep
+data/exports/*
+!data/exports/.gitkeep
+data/screenshots/*
+!data/screenshots/.gitkeep
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+# Generated inspection and export files
+data/exports/*
+!data/exports/.gitkeep
+
+data/inspection_results/*
+!data/inspection_results/.gitkeep
+
+data/screenshots/*
+!data/screenshots/.gitkeep
+
+# Local environment
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+# Private instructor materials
+docs/INSTRUCTOR_NOTES.md
+solutions/

@@ -1,0 +1,21 @@
+{
+  "requested_url": "https://example.com/",
+  "url": "https://example.com/",
+  "title": "Example Domain",
+  "status": 200,
+  "headings": [
+    "Example Domain"
+  ],
+  "buttons": [],
+  "links": [
+    {
+      "text": "More information...",
+      "href": "https://www.iana.org/domains/example"
+    }
+  ],
+  "inputs": [],
+  "forms_count": 0,
+  "tables_count": 0,
+  "success": true,
+  "error": null
+}
