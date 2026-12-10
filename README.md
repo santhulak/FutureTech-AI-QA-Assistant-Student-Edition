@@ -1,4 +1,4 @@
-# FutureTech AI QA Assistant — GitHub Student Edition
+# FutureTech AI QA Assistant
 
 <p align="center">
   <strong>Learn. Build. Test. Automate.</strong>
